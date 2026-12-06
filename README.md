@@ -2,6 +2,20 @@
 
 该案例的 Python 计算与仿真部分，包含执行机构计算、采棉头位移与压力、风机调速和油箱温升。升降采用给定运动曲线计算压力。
 
+## 工程图与仿真
+
+**液压泵站三维模型**
+
+![液压泵站三维模型](docs/screenshots/cotton-hydraulics-pump.jpg)
+
+**棉花收获机液压原理**
+
+![棉花收获机液压原理](docs/screenshots/cotton-hydraulics-schematic.jpg)
+
+**液压仿真曲线**
+
+![液压仿真曲线](docs/screenshots/cotton-hydraulics-simulation.jpg)
+
 ## 运行
 
 ~~~powershell
